@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-29.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774940.svg)](https://doi.org/10.5281/zenodo.25774940)
 
 Analytic classification of the transverse fluctuation spectrum around degree-$n$ ($n \ge 1$) Nielsen-Olesen vortices in the 2D $SU(2)_{\mathrm{global}} \times U(1)_{\mathrm{local}}$ semilocal model, proving the Bogomolny threshold kernel at $\beta = 1$, global stability for $\beta \le 1$, exterior channel positivity for $|k| \ge n$, and the all-channel logarithmic Efimov instability count $N_k(\beta) = \frac{\sqrt{n^2 - k^2}}{2\pi}\ln\beta + O_{n,k}(1)$ for every $|k| < n$, supported by a standalone zero-sorry Lean 4.36.0 kernel, SymPy/50-digit `mpmath` checks, and a zero-libm C99 diagnostic suite.
 

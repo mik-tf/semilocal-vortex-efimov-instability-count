@@ -2,7 +2,7 @@
 title: "An Infinite Cascade Inside a Magnetic Vortex: Transverse Efimov Instabilities of Semilocal Strings"
 author: "Michaël Perreault"
 description: "A plain-English companion explaining how embedded Nielsen-Olesen vortices in two-dimensional semilocal theory develop a logarithmic Efimov cascade of transverse instabilities across all angular channels |k| < n, correcting a prior single-mode assertion."
-date: "2026-12-30"
+date: "2026-12-29"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Semilocal vortex, Nielsen-Olesen vortex, Efimov instability, Bogomolny threshold, Morse index, Lean 4.
 
-*Version 1.0, 2026-12-30. Companion introduction. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-29. DOI: [10.5281/zenodo.25774940](https://doi.org/10.5281/zenodo.25774940). Companion introduction. This work is licensed under CC BY 4.0.*
 
 # When a vortex invites a second Higgs field {#sec.intro}
 

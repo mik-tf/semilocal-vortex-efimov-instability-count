@@ -2,7 +2,7 @@
 title: "2D Semilocal Vortex Transverse Spectrum: Bogomolny Threshold Kernel, Stability Dichotomy, and All-Channel Logarithmic Efimov Instability Count"
 description: "An analytic and formally supported classification of the transverse fluctuation spectrum around degree-n Nielsen-Olesen vortices in the 2D semilocal model, proving the Bogomolny threshold kernel at beta = 1, global stability for beta <= 1, exterior channel positivity for |k| >= n, and the logarithmic Efimov instability count N_k(beta) = sqrt(n^2 - k^2) ln(beta)/(2 pi) + O(1) across all |k| < n."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-29"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q51, 35P05, 81T13, 34B24.
 
-*Version 1.0, 2026-12-30. Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-29. DOI: [10.5281/zenodo.25774940](https://doi.org/10.5281/zenodo.25774940). Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -469,7 +469,7 @@ Three scope boundaries define the limits of these results. First, Theorem 1.3 pr
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/semilocal-vortex-efimov-instability-count; the archived DOI is added in version 1.0.1. The standalone C99 certifier (cert_semilocal.c and sl_interval.h) builds with zero libm, zero FMA, zero hardware square-root, and zero x87 instructions under deterministic C99 flags. Executing bash verify.sh runs all SymPy symbolic identities, 50-digit mpmath containment and Lobatto-IIIA/GL6 cross-checks, boundary hypothesis scans, C99 -O0/-O2/UBSan+ASan parity and 6/6 sabotage checks, binary ELF/disassembly audits, and SHA-256 verification against results/SHA256SUMS; inside directory lean, lake build, lake env leanchecker SemilocalVortex, and lake env lean AxiomsCheck.lean replay the Lean 4.36.0 kernel.
+The code and data are archived at https://github.com/mik-tf/semilocal-vortex-efimov-instability-count (DOI: 10.5281/zenodo.25774940). The standalone C99 certifier (cert_semilocal.c and sl_interval.h) builds with zero libm, zero FMA, zero hardware square-root, and zero x87 instructions under deterministic C99 flags. Executing bash verify.sh runs all SymPy symbolic identities, 50-digit mpmath containment and Lobatto-IIIA/GL6 cross-checks, boundary hypothesis scans, C99 -O0/-O2/UBSan+ASan parity and 6/6 sabotage checks, binary ELF/disassembly audits, and SHA-256 verification against results/SHA256SUMS; inside directory lean, lake build, lake env leanchecker SemilocalVortex, and lake env lean AxiomsCheck.lean replay the Lean 4.36.0 kernel.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
