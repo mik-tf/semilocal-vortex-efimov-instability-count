@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.o
+*.out
+results/cert_ah_death_O0
+results/cert_ah_death_O2
+results/cert_ah_death_san
+lean/.lake/

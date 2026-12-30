@@ -1,0 +1,6 @@
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O0 -o results/.cert_semilocal_O0 code/cert_semilocal.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O2 -o results/.cert_semilocal_O2 code/cert_semilocal.c
+gcc -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno -O1 -fsanitize=undefined,address -fno-sanitize-recover=all -o results/.cert_semilocal_san code/cert_semilocal.c
+results/.cert_semilocal_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_semilocal_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+results/.cert_semilocal_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1

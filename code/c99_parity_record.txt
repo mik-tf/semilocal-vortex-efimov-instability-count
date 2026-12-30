@@ -1,0 +1,12 @@
+C99 Zero-Libm Parity & Binary Audit Record
+==========================================
+Source: code/cert_semilocal.c, code/sl_interval.h
+Flags: -std=c99 -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno
+Binary audit (objdump / readelf / ldd): FMA=0 hwsqrt=0 x87=0 libm_elf=0 on all builds; libm_ldd=0 on all uninstrumented builds (libm_ldd=1 on UBSan+ASan builds from sanitizer runtime linkage only).
+
+Dual-compiler cross-optimization parity (--self-test):
+- GCC 13.3.0 (-O0, -O2, -O3, -O1 UBSan+ASan): byte-identical SHA-256 93f3e8c3a646a79929c77db20ad90b1c54553eca25a28c5ecc35f4c62130b728
+- GCC 15.2.0 (-O0, -O2, -O3, -O1 UBSan+ASan): byte-identical SHA-256 93f3e8c3a646a79929c77db20ad90b1c54553eca25a28c5ecc35f4c62130b728
+- Clang 21.1.8 (-O2): byte-identical SHA-256 93f3e8c3a646a79929c77db20ad90b1c54553eca25a28c5ecc35f4c62130b728
+
+Summary: -O0 == -O2 == -O3 == UBSan+ASan (GCC 13.3.0 / GCC 15.2.0 / Clang 21.1.8) byte-identical PASS, FMA=0, 6/6 sabotage rejections PASS.

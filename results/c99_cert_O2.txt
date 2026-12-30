@@ -1,0 +1,73 @@
+=== 2D Semilocal Vortex Zero-Libm C99 Certifier ===
+Rounding mode check: SSE MXCSR saved/restored, FE_TONEAREST base + RC=+inf interval arithmetic
+Interval kernel check: sqrt(3) in [0x1.bb67ae8584caap+0, 0x1.bb67ae8584cabp+0], 1/3 in [0x1.5555555555555p-2, 0x1.5555555555556p-2]
+Theorem 2 subcritical check (beta in {0.2,0.5,0.9}, n=1..3, |k|<=n): PASS (all N_k = 0)
+
+--- Efimov Staircase & Interval Remainder Table (N=1600 grid) ---
+  n=1 k=+0 beta=   10.0 N=1 rem=[+0.633532 (0x1.445e5524bd1a2p-1), +0.633533 (0x1.445e5524bd1a9p-1)]
+  n=1 k=+0 beta=  100.0 N=1 rem=[+0.267064 (0x1.11795492f469p-2), +0.267065 (0x1.11795492f46ap-2)]
+  n=1 k=+0 beta= 3000.0 N=2 rem=[+0.725747 (0x1.73951d368183p-1), +0.725748 (0x1.73951d368183ap-1)]
+  n=1 k=+0 beta=10000.0 N=2 rem=[+0.534128 (0x1.11795492f4692p-1), +0.534129 (0x1.11795492f469ep-1)]
+  n=1 k=+0 beta=50000.0 N=2 rem=[+0.277978 (0x1.1ca679ad5d614p-2), +0.277979 (0x1.1ca679ad5d63p-2)]
+  Summary n=1 |k|<n outward remainder envelope across [10, 50000]: [-0.099404 (-0x1.9728048e458ap-4), 0.725748 (0x1.73951d368183ap-1)]
+  n=2 k=-1 beta=   10.0 N=0 rem=[-0.634741 (-0x1.44fcc09ee96e6p-1), -0.634740 (-0x1.44fcc09ee96dap-1)]
+  n=2 k=+0 beta=   10.0 N=1 rem=[+0.267064 (0x1.11795492f468ap-2), +0.267065 (0x1.11795492f46a4p-2)]
+  n=2 k=+1 beta=   10.0 N=1 rem=[+0.365259 (0x1.76067ec22d234p-2), +0.365260 (0x1.76067ec22d24cp-2)]
+  n=2 k=-1 beta=  100.0 N=1 rem=[-0.269482 (-0x1.13f3027ba5b9p-2), -0.269481 (-0x1.13f3027ba5b6cp-2)]
+  n=2 k=+0 beta=  100.0 N=1 rem=[-0.465872 (-0x1.dd0d56da172ep-2), -0.465871 (-0x1.dd0d56da172cp-2)]
+  n=2 k=+1 beta=  100.0 N=1 rem=[-0.269482 (-0x1.13f3027ba5b9p-2), -0.269481 (-0x1.13f3027ba5b6cp-2)]
+  n=2 k=-1 beta= 3000.0 N=1 rem=[-1.207071 (-0x1.3502991c6c866p+0), -1.207070 (-0x1.3502991c6c85ap+0)]
+  n=2 k=+0 beta= 3000.0 N=2 rem=[-0.548506 (-0x1.18d5c592fcfap-1), -0.548505 (-0x1.18d5c592fcf8cp-1)]
+  n=2 k=+1 beta= 3000.0 N=2 rem=[-0.207071 (-0x1.a814c8e36433p-3), -0.207070 (-0x1.a814c8e3642dp-3)]
+  n=2 k=-1 beta=10000.0 N=2 rem=[-0.538964 (-0x1.13f3027ba5b8cp-1), -0.538963 (-0x1.13f3027ba5b7p-1)]
+  n=2 k=+0 beta=10000.0 N=3 rem=[+0.068257 (0x1.1795492f4692p-4), +0.068258 (0x1.1795492f469ep-4)]
+  n=2 k=+1 beta=10000.0 N=2 rem=[-0.538964 (-0x1.13f3027ba5b8cp-1), -0.538963 (-0x1.13f3027ba5b7p-1)]
+  n=2 k=-1 beta=50000.0 N=2 rem=[-0.982629 (-0x1.f71b0b4a4a12cp-1), -0.982628 (-0x1.f71b0b4a4a10cp-1)]
+  n=2 k=+0 beta=50000.0 N=3 rem=[-0.444043 (-0x1.c6b30ca5453d8p-2), -0.444042 (-0x1.c6b30ca5453ap-2)]
+  n=2 k=+1 beta=50000.0 N=3 rem=[+0.017371 (0x1.1c9e96b6bda8p-6), +0.017372 (0x1.1c9e96b6bde8p-6)]
+  Summary n=2 |k|<n outward remainder envelope across [10, 50000]: [-1.207071 (-0x1.3502991c6c866p+0), 0.365260 (0x1.76067ec22d24cp-2)]
+  n=3 k=-2 beta=   10.0 N=0 rem=[-0.819447 (-0x1.a38e8ba811743p-1), -0.819446 (-0x1.a38e8ba811732p-1)]
+  n=3 k=-1 beta=   10.0 N=0 rem=[-1.036528 (-0x1.0959dd287e7ffp+0), -1.036527 (-0x1.0959dd287e7f5p+0)]
+  n=3 k=+0 beta=   10.0 N=1 rem=[-0.099404 (-0x1.9728048e458cp-4), -0.099403 (-0x1.9728048e4583p-4)]
+  n=3 k=+1 beta=   10.0 N=1 rem=[-0.036528 (-0x1.2b3ba50fcffep-5), -0.036527 (-0x1.2b3ba50fcfeap-5)]
+  n=3 k=+2 beta=   10.0 N=1 rem=[+0.180553 (0x1.71c5d15fba2f4p-3), +0.180554 (0x1.71c5d15fba338p-3)]
+  n=3 k=-2 beta=  100.0 N=0 rem=[-1.638894 (-0x1.a38e8ba81173fp+0), -1.638893 (-0x1.a38e8ba811734p+0)]
+  n=3 k=-1 beta=  100.0 N=1 rem=[-1.073055 (-0x1.12b3ba50fcffcp+0), -1.073054 (-0x1.12b3ba50fcfecp+0)]
+  n=3 k=+0 beta=  100.0 N=2 rem=[-0.198807 (-0x1.9728048e458ap-3), -0.198806 (-0x1.9728048e4583p-3)]
+  n=3 k=+1 beta=  100.0 N=2 rem=[-0.073055 (-0x1.2b3ba50fcffcp-4), -0.073054 (-0x1.2b3ba50fcfecp-4)]
+  n=3 k=+2 beta=  100.0 N=1 rem=[-0.638894 (-0x1.471d175022e7ep-1), -0.638893 (-0x1.471d175022e68p-1)]
+  n=3 k=-2 beta= 3000.0 N=1 rem=[-1.849317 (-0x1.d96cca8b177p+0), -1.849316 (-0x1.d96cca8b176ecp+0)]
+  n=3 k=-1 beta= 3000.0 N=2 rem=[-1.604132 (-0x1.9aa85fa3d9df4p+0), -1.604131 (-0x1.9aa85fa3d9dep+0)]
+  n=3 k=+0 beta= 3000.0 N=3 rem=[-0.822759 (-0x1.a540a85c7b774p-1), -0.822758 (-0x1.a540a85c7b75p-1)]
+  n=3 k=+1 beta= 3000.0 N=3 rem=[-0.604132 (-0x1.3550bf47b3be8p-1), -0.604131 (-0x1.3550bf47b3bcp-1)]
+  n=3 k=+2 beta= 3000.0 N=2 rem=[-0.849317 (-0x1.b2d995162eep-1), -0.849316 (-0x1.b2d995162edd8p-1)]
+  n=3 k=-2 beta=10000.0 N=2 rem=[-1.277788 (-0x1.471d175022e7cp+0), -1.277787 (-0x1.471d175022e6ap+0)]
+  n=3 k=-1 beta=10000.0 N=3 rem=[-1.146110 (-0x1.256774a1f9ff4p+0), -1.146109 (-0x1.256774a1f9fdcp+0)]
+  n=3 k=+0 beta=10000.0 N=4 rem=[-0.397614 (-0x1.9728048e458ap-2), -0.397613 (-0x1.9728048e4585p-2)]
+  n=3 k=+1 beta=10000.0 N=3 rem=[-1.146110 (-0x1.256774a1f9ff4p+0), -1.146109 (-0x1.256774a1f9fdcp+0)]
+  n=3 k=+2 beta=10000.0 N=3 rem=[-0.277788 (-0x1.1c745d408b9fp-2), -0.277787 (-0x1.1c745d408b9a8p-2)]
+  n=3 k=-2 beta=50000.0 N=2 rem=[-1.850557 (-0x1.d9be115f9b34p+0), -1.850556 (-0x1.d9be115f9b32cp+0)]
+  n=3 k=-1 beta=50000.0 N=4 rem=[-0.870612 (-0x1.bdc0c9250972p-1), -0.870611 (-0x1.bdc0c925096e8p-1)]
+  n=3 k=+0 beta=50000.0 N=5 rem=[-0.166064 (-0x1.541925efcfbap-3), -0.166063 (-0x1.541925efcfacp-3)]
+  n=3 k=+1 beta=50000.0 N=4 rem=[-0.870612 (-0x1.bdc0c9250972p-1), -0.870611 (-0x1.bdc0c925096e8p-1)]
+  n=3 k=+2 beta=50000.0 N=3 rem=[-0.850557 (-0x1.b37c22bf3668p-1), -0.850556 (-0x1.b37c22bf36658p-1)]
+  Summary n=3 |k|<n outward remainder envelope across [10, 50000]: [-1.850557 (-0x1.d9be115f9b34p+0), 0.180554 (0x1.71c5d15fba338p-3)]
+
+--- Birth Threshold Diagnostics (N=1600 vs N=2400, O(h^2) Richardson) ---
+  beta_2^(1,0)  : N1600=2981.59875886 (0x1.74b32908560bp+11), N2400=2981.65135292 (0x1.74b4d7e215a74p+11), Rich=2981.69342817 (0x1.74b63090488aap+11), rel=1.76e-05
+  beta_c^(2,-1) : N1600=39.49984163 (0x1.3bffacf890404p+5), N2400=39.50091658 (0x1.3c01e08da54e4p+5), Rich=39.50177654 (0x1.3c03a36b4fbfdp+5), rel=2.72e-05
+  beta_2^(2,0)  : N1600=134.15601415 (0x1.0c4fe116316dcp+7), N2400=134.15751355 (0x1.0c50a59dad244p+7), Rich=134.15871307 (0x1.0c5142d6dce96p+7), rel=1.12e-05
+  beta_2^(2,1)  : N1600=404.12567077 (0x1.94202bf5a072fp+8), N2400=404.12873163 (0x1.9420f48e512fep+8), Rich=404.13118031 (0x1.94219508782d7p+8), rel=7.57e-06
+  beta_c^(3,-2) : N1600=170.51026511 (0x1.55054177e4e2p+7), N2400=170.51597401 (0x1.55082dbeed7ffp+7), Rich=170.52054114 (0x1.550a845e2797ep+7), rel=3.35e-05
+  beta_c^(3,-1) : N1600=15.91033993 (0x1.fd2181352a842p+3), N2400=15.91088863 (0x1.fd25ffea6897ep+3), Rich=15.91132759 (0x1.fd29987b670e2p+3), rel=3.45e-05
+
+--- Paired Negative-Control Sabotage Suite (MT-424) ---
+  S1 (flip scalar potential sign): REJECTED (base N=1, mutant N=0) [PASS]
+  S2 (drop exterior Robin m*u): REJECTED (base N=1, mutant N=2) [PASS]
+  S3 (wrong winding n->n-1 + tail): REJECTED (base N=1, mutant N=0) [PASS]
+  S4 (negate k -> -k at n=2,k=1): REJECTED (base N=1, mutant N=0) [PASS]
+  S5 (wrong Efimov slope mu/pi): REJECTED (mutant -1.4440 < base lo 0.2780) [PASS]
+  S6 (MXCSR RC=-inf rounding fault): REJECTED (fail-closed containment abort) [PASS]
+Sabotage suite: 6/6 single-target mutants rejected.
+
+STATUS: ALL PASS

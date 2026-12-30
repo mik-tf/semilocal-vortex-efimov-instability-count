@@ -1,0 +1,14 @@
+import SemilocalVortex
+
+#print axioms SemilocalVortex.channel_comparison_ge_pos
+#print axioms SemilocalVortex.channel_comparison_le_neg
+#print axioms SemilocalVortex.bogomolny_factorization_identity
+#print axioms SemilocalVortex.log_radius_supersolution_identity
+#print axioms SemilocalVortex.bogomolny_kernel_vanishes
+#print axioms SemilocalVortex.subcritical_supersolution_pos
+#print axioms SemilocalVortex.supercritical_negative_test
+#print axioms SemilocalVortex.transformed_potential_identity
+#print axioms SemilocalVortex.prufer_phase_derivative_identity
+#print axioms SemilocalVortex.prufer_phase_error_bound
+#print axioms SemilocalVortex.efimov_prufer_counting_bound
+#print axioms SemilocalVortex.int_mu_sq_pos

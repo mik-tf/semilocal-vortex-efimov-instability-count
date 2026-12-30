@@ -1,0 +1,12 @@
+'SemilocalVortex.channel_comparison_ge_pos' does not depend on any axioms
+'SemilocalVortex.channel_comparison_le_neg' does not depend on any axioms
+'SemilocalVortex.bogomolny_factorization_identity' does not depend on any axioms
+'SemilocalVortex.log_radius_supersolution_identity' does not depend on any axioms
+'SemilocalVortex.bogomolny_kernel_vanishes' does not depend on any axioms
+'SemilocalVortex.subcritical_supersolution_pos' does not depend on any axioms
+'SemilocalVortex.supercritical_negative_test' does not depend on any axioms
+'SemilocalVortex.transformed_potential_identity' does not depend on any axioms
+'SemilocalVortex.prufer_phase_derivative_identity' does not depend on any axioms
+'SemilocalVortex.prufer_phase_error_bound' does not depend on any axioms
+'SemilocalVortex.efimov_prufer_counting_bound' does not depend on any axioms
+'SemilocalVortex.int_mu_sq_pos' depends on axioms: [propext, Quot.sound]

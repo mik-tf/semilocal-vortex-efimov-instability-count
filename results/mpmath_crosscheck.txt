@@ -1,0 +1,31 @@
+=== SymPy Exact Algebraic & Differential Verification ===
+S1. Log-radius identity r^2 L_k(r^{k-n} f) / (r^{k-n} f) = -2(k-n)(q-(n-a)): EXACT ZERO [PASS]
+S2. Bogomolny threshold factorization L_k = D_k^* D_k at beta=1: EXACT ZERO [PASS]
+S3. Transformed quadratic form u = f*v with exact boundary derivative: EXACT ZERO [PASS]
+S4. Channel comparison (k-a)^2 - (n-a)^2 = (k-n)(k+n-2a): EXACT ZERO [PASS]
+S5. Prufer phase derivative theta_s = mu + q*sin(2*theta) - 2(n-k)a/mu*sin^2(theta): EXACT ZERO [PASS]
+S6. Gauge envelope ODE b'' - b'/r = 2 f^2 b for b = n - a: EXACT ZERO [PASS]
+S7. Modified Bessel envelope (alpha r K_1(alpha r))'' - (alpha r K_1(alpha r))'/r = alpha^2 (alpha r K_1): EXACT ZERO [PASS]
+
+=== 50-Digit mpmath Constant, Envelope, Containment & Lobatto-GL6 Crosscheck ===
+Constant enclosure check: ln(2) and pi binary64 brackets verified at 50 digits [PASS]
+I_gauge(0,1) = int_0^1 (1 - sqrt(2) r K_1(sqrt(2) r))/r dr = 0.46978428534764136136
+  n=1 k=+0: mu=sqrt(1)=1.0, slope=mu/(2pi)=0.1591549430918953, period=exp(2pi/mu)=535.491655525, R_env=2.35428837705
+  n=2 k=-1: mu=sqrt(3)=1.732050807568877, slope=mu/(2pi)=0.275664447710896, period=exp(2pi/mu)=37.6223665453, R_env=1.59743172767
+  n=2 k=+0: mu=sqrt(4)=2.0, slope=mu/(2pi)=0.3183098861837907, period=exp(2pi/mu)=23.1406926328, R_env=2.35428837705
+  n=2 k=+1: mu=sqrt(3)=1.732050807568877, slope=mu/(2pi)=0.275664447710896, period=exp(2pi/mu)=37.6223665453, R_env=3.55146780691
+  n=3 k=-2: mu=sqrt(5)=2.23606797749979, slope=mu/(2pi)=0.3558812717085885, period=exp(2pi/mu)=16.6086873435, R_env=1.38737816511
+  n=3 k=-1: mu=sqrt(8)=2.82842712474619, slope=mu/(2pi)=0.450158158078553, period=exp(2pi/mu)=9.22061251887, R_env=1.82432103648
+  n=3 k=+0: mu=sqrt(9)=3.0, slope=mu/(2pi)=0.477464829275686, period=exp(2pi/mu)=8.12052739667, R_env=2.35428837705
+  n=3 k=+1: mu=sqrt(8)=2.82842712474619, slope=mu/(2pi)=0.450158158078553, period=exp(2pi/mu)=9.22061251887, R_env=3.06434506826
+  n=3 k=+2: mu=sqrt(5)=2.23606797749979, slope=mu/(2pi)=0.3558812717085885, period=exp(2pi/mu)=16.6086873435, R_env=4.22218501818
+
+--- 50-Digit C99 Hex Interval Containment Check (45/45 rows verified) [PASS] ---
+
+--- Independent NumPy Lobatto-IIIA / GL6 Working-Precision Birth Thresholds ---
+  beta_2^(1,0)  : GL6=2981.69344602
+  beta_c^(2,-1) : GL6=39.50177645
+  beta_2^(2,0)  : GL6=134.15871407
+  beta_2^(2,1)  : GL6=404.13118528
+  beta_c^(3,-2) : GL6=170.52053983
+  beta_c^(3,-1) : GL6=15.91132766

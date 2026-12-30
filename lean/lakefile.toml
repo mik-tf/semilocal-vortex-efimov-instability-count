@@ -1,0 +1,5 @@
+name = "semilocal_vortex"
+defaultTargets = ["SemilocalVortex"]
+
+[[lean_lib]]
+name = "SemilocalVortex"

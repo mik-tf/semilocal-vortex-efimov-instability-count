@@ -1,0 +1,8 @@
+=== SymPy Exact Algebraic & Differential Verification ===
+S1. Log-radius identity r^2 L_k(r^{k-n} f) / (r^{k-n} f) = -2(k-n)(q-(n-a)): EXACT ZERO [PASS]
+S2. Bogomolny threshold factorization L_k = D_k^* D_k at beta=1: EXACT ZERO [PASS]
+S3. Transformed quadratic form u = f*v with exact boundary derivative: EXACT ZERO [PASS]
+S4. Channel comparison (k-a)^2 - (n-a)^2 = (k-n)(k+n-2a): EXACT ZERO [PASS]
+S5. Prufer phase derivative theta_s = mu + q*sin(2*theta) - 2(n-k)a/mu*sin^2(theta): EXACT ZERO [PASS]
+S6. Gauge envelope ODE b'' - b'/r = 2 f^2 b for b = n - a: EXACT ZERO [PASS]
+S7. Modified Bessel envelope (alpha r K_1(alpha r))'' - (alpha r K_1(alpha r))'/r = alpha^2 (alpha r K_1): EXACT ZERO [PASS]
